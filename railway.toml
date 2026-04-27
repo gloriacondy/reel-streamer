@@ -1,0 +1,5 @@
+[build]
+command = "npm install && pip install yt-dlp"
+
+[deploy]
+startCommand = "node server.js"
